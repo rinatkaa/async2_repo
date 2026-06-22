@@ -1,0 +1,12 @@
+#django-cors-headers
+
+Django==5.0.4
+django-debug-toolbar
+psycopg[binary]==3.1.18
+python-dotenv==1.0.1
+split-settings==1.0.0
+uwsgi
+elasticsearch==8.6.2
+tenacity
+pydantic
+djangorestframework

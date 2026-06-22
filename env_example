@@ -1,0 +1,34 @@
+PROJECT_NAME="Movie theater"
+PROJECT_DESCRIPTION="The best movie theater for averyone"
+
+# dns имя как в docker compose
+DB_HOST=cinema-db
+DB_PORT=5432
+
+DJANGO_DEBUG=True
+DJANGO_SECRET_KEY=folaskdfjYHLHhjlhljkh7678yhlkjgkfkfgkjo
+DJANGO_DB_OPTIONS="-c search_path=public,content"
+DJANGO_ALLOWED_HOSTS=127.0.0.1,localhost,0.0.0.0
+DJANGO_SUPERUSER_USERNAME=admin4
+DJANGO_SUPERUSER_PASSWORD=admin4all
+DJANGO_SUPERUSER_EMAIL=admin@domain.com
+DJANGO_PORT=8000
+
+# Настройки ES
+ELASTIC_PORT=9200
+ELASTIC_HOST=http://localhost:$ELASTIC_PORT
+
+# количество фильмов за одну итерацию
+ELASTIC_ES_CHUNK_SIZE=500
+# количество документов в одном bulk-запросе
+ELASTIC_ES_BULK_SIZE=200
+
+POSTGRES_DB=cinema
+POSTGRES_USER=postgres
+POSTGRES_PASSWORD=postgres123
+
+REDIS_HOST=localhost
+REDIS_PORT=6379
+
+# fastapi
+FAPP_PORT=8001

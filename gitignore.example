@@ -1,0 +1,17 @@
+# Python-generated files
+**/__pycache__/
+**/venv/
+**/test/
+*.py[oc]
+build/
+wheels/
+shared-data/
+*.egg-info
+test**
+
+# Project files
+.venv
+.idea/
+.DS_Store
+.env
+.vscode/

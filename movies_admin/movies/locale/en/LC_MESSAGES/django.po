@@ -1,0 +1,127 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-16 21:03+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: movies/admin.py:41 movies/models.py:76
+msgid "verbose_Genres"
+msgstr ""
+
+#: movies/apps.py:7
+msgid "movies"
+msgstr ""
+
+#: movies/models.py:52 movies/models.py:145 movies/models.py:181
+msgid "created"
+msgstr ""
+
+#: movies/models.py:67 movies/models.py:142
+msgid "genre"
+msgstr ""
+
+#: movies/models.py:68 movies/models.py:99
+msgid "description"
+msgstr ""
+
+#: movies/models.py:75
+msgid "verbose_Genre"
+msgstr ""
+
+#: movies/models.py:81
+msgid "name"
+msgstr ""
+
+#: movies/models.py:88
+msgid "verbose_Person"
+msgstr ""
+
+#: movies/models.py:89
+msgid "verbose_Persons"
+msgstr ""
+
+#: movies/models.py:93
+msgid "movie"
+msgstr ""
+
+#: movies/models.py:94
+msgid "tv show"
+msgstr ""
+
+#: movies/models.py:98
+msgid "title"
+msgstr ""
+
+#: movies/models.py:100
+msgid "creation_date"
+msgstr ""
+
+#: movies/models.py:102
+msgid "rating"
+msgstr ""
+
+#: movies/models.py:110
+msgid "type"
+msgstr ""
+
+#: movies/models.py:118
+msgid "genres"
+msgstr ""
+
+#: movies/models.py:127
+msgid "verbose_Film"
+msgstr ""
+
+#: movies/models.py:128
+msgid "verbose_Films"
+msgstr ""
+
+#: movies/models.py:152
+msgid "verbose_genre_filework"
+msgstr ""
+
+#: movies/models.py:153
+msgid "verbose_genre_fileworks"
+msgstr ""
+
+#: movies/models.py:163
+msgid "actor"
+msgstr ""
+
+#: movies/models.py:164
+msgid "director"
+msgstr ""
+
+#: movies/models.py:165
+msgid "writer"
+msgstr ""
+
+#: movies/models.py:172
+msgid "person"
+msgstr ""
+
+#: movies/models.py:176
+msgid "role"
+msgstr ""
+
+#: movies/models.py:188
+msgid "verbose_person_filework"
+msgstr ""
+
+#: movies/models.py:189
+msgid "verbose_person_fileworks"
+msgstr ""

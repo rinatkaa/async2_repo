@@ -1,0 +1,6 @@
+fastapi[standard]
+elasticsearch[async]==8.13.2
+elastic-transport==8.17.1
+redis==5.0.4
+orjson
+ruff==0.15.17
